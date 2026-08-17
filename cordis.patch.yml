@@ -1,0 +1,7 @@
+# dsh-workspace-reveal bundle patch: inserts this plugin's own row so the
+# client-modules node half scans it into window.__DSH_BOOT__. The node half
+# (`lib/index.js`) is an empty apply; the browser half ships via exports["./client"].
+
+- insert:
+    - id: workspace-reveal
+      name: dsh-workspace-reveal
